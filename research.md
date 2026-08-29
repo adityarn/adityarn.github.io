@@ -4,6 +4,15 @@ title: Research Interests
 [Home](index.html) | [Publications](publications.html) | [Research](research.html) | [Teaching](teaching.html) | [Outreach](outreach.html) |  [Full CV](https://github.com/adityarn/CV/blob/master/CV.pdf)|  [Blog/Art](https://adityarn.github.io/kadal/) |
 
 
+## Drivers of Antarctic sea ice decline
+
+ <figure>
+  <img src="./Images/seaIceProcesses_v2.png" alt="Sea ice processes" style="width:50%">
+  <figcaption>Processes driving the deccline of Antarctic sea ice over the period 2015--2023. See 
+<a href="https://www.science.org/doi/10.1126/sciadv.aeb0166"> <b>here</b> </a> for more details.</figcaption>
+</figure>
+
+
 ## Antarctic continental shelf and continental shelf break processes.
 
  <figure>
