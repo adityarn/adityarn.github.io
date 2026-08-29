@@ -3,6 +3,14 @@ title: Outreach
 ---
 [Home](index.html) | [Publications](publications.html) | [Research](research.html) | [Teaching](teaching.html) | [Outreach](outreach.html) |  [Full CV](https://github.com/adityarn/CV/blob/master/CV.pdf)| [Blog/Art](https://adityarn.github.io/kadal/) |
 
+
+## News and Media Outreach
+
+* [Antarctic sea ice defied global warming for decades – now, hidden ocean heat is breaking through](https://theconversation.com/antarctic-sea-ice-defied-global-warming-for-decades-now-hidden-ocean-heat-is-breaking-through-282356)
+* [News coverage of Narayanan et al. (2026)](https://scienceadvances.altmetric.com/details/196255035)
+* [News coverage of Narayanan et al. (2024)](https://scienceadvances.altmetric.com/details/163022301/news)
+
+
 ## Blog
 
 * [Kadal: academic blog](https://adityarn.github.io/kadal/)

@@ -6,6 +6,7 @@ title: Publications
     
 # Journals
 
+1. Wang, X., Naveira Garabato, A.C., Fernandez Castro, B., Wang, X., Swart, S., Du Plessis, M., **Narayanan, A.**, Silvano, A., Clément, L. and Lindeman, M.R., 2026. Preconditioning of polynya formation by ocean mixing at Maud Rise, Antarctica. Journal of Geophysical Research: Oceans, 131(8), p.e2025JC023554. [Full text](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JC023554?af=R)
 1. **Narayanan, A.**, Ayres, H., England, M. H., Haumann, F. A., Mazloff, M. R., Silvano, A., Spira, T., Zhou, S., & Naveira Garabato, A. C. (2026). Compound Drivers of Antarctic Sea Ice Loss and Southern Ocean Destratification. (2026). Science Advances. [Full text.](https://www.science.org/doi/10.1126/sciadv.aeb0166)
 1. Theo Spira, Marcel du Plessis, F. Alexander Haumann, Isabelle Giddy, **Aditya Narayanan**, Alessandro Silvano, Sebastiaan Swart (2026). Wind-triggered Antarctic sea ice decline preconditioned by thinning Winter Water. Nature Climate Change. [Full text](https://www.nature.com/articles/s41558-026-02601-4)
 1. Lu Zhou, Holly Ayres, Birte Gülk, **Aditya Narayanan**, Casimir de Lavergne, Malin Ödalen, Alessandro Silvano, Xingchi Wang, Margaret Lindeman, and Nadine Steiger, (2026). Review article: Weddell Sea polynya Formation, Cessation and Climatic Impacts. The Cryosphere; | [Full text.](https://tc.copernicus.org/articles/20/285/2026/)
