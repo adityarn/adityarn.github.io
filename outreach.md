@@ -1,29 +1,43 @@
 ---
 title: Outreach
 ---
-[Home](index.html) | [Publications](publications.html) | [Research](research.html) | [Teaching](teaching.html) | [Outreach](outreach.html) |  [Full CV](https://github.com/adityarn/CV/blob/master/CV.pdf)| [Blog/Art](https://adityarn.github.io/kadal/) |
 
+## Articles and media coverage
 
-## News and Media Outreach
+::: {.entries}
+### [Antarctic sea ice defied global warming for decades – now, hidden ocean heat is breaking through](https://theconversation.com/antarctic-sea-ice-defied-global-warming-for-decades-now-hidden-ocean-heat-is-breaking-through-282356)
 
-* [Antarctic sea ice defied global warming for decades – now, hidden ocean heat is breaking through](https://theconversation.com/antarctic-sea-ice-defied-global-warming-for-decades-now-hidden-ocean-heat-is-breaking-through-282356)
-* [News coverage of Narayanan et al. (2026)](https://scienceadvances.altmetric.com/details/196255035)
-* [News coverage of Narayanan et al. (2024)](https://scienceadvances.altmetric.com/details/163022301/news)
+The Conversation · 2026 · Co-authored article
 
+### [Antarctic sea ice decline](https://scienceadvances.altmetric.com/details/196255035)
 
-## Blog
+Altmetric · 2026 study · Media coverage
 
-* [Kadal: academic blog](https://adityarn.github.io/kadal/)
-* [IAPSO ECS newsletter](https://www.iapsoecs.org/newsletter/)
+### [The Maud Rise polynya](news.html)
 
+2024 · News articles
 
-## Talks Online
+[More coverage of the Maud Rise study on Altmetric](https://scienceadvances.altmetric.com/details/163022301/news)
+:::
 
-* 2022: [Webinar on the EU funded project: Southern Ocean Carbon and Heat Impacts on Climate (SOCHIC)](https://www.youtube.com/watch?v=Usky53wAa80)
-* 2021: [Webinar on the Weddell Sea polynyas](https://www.youtube.com/watch?v=C1HVuRRD-fI&t=304s)
+## Recorded talks
 
+::: {.entries}
+### [Southern Ocean Carbon and Heat Impact on Climate](https://www.youtube.com/watch?v=Usky53wAa80)
 
-## Code and Open Data
+SO-CHIC project · 2022 · Webinar recording
 
-* [Github repositories](https://github.com/adityarn)
-* [Open Science Foundation repositories](https://osf.io/gcjbk/)
+### [Weddell Sea polynyas](https://www.youtube.com/watch?v=C1HVuRRD-fI&t=304s)
+
+2021 · Webinar recording
+:::
+
+## Blogs and newsletters
+
+- [Kadal](https://adityarn.github.io/kadal/) · Academic blog
+- [IAPSO Early Career Scientists newsletter](https://www.iapsoecs.org/newsletter/) · Newsletter
+
+## Code and open data
+
+- [GitHub repositories](https://github.com/adityarn) · Code and teaching materials
+- [Open Science Framework](https://osf.io/gcjbk/) · Research repository

@@ -1,47 +1,55 @@
 ---
-title: Research Interests
+title: Research
 ---
-[Home](index.html) | [Publications](publications.html) | [Research](research.html) | [Teaching](teaching.html) | [Outreach](outreach.html) |  [Full CV](https://github.com/adityarn/CV/blob/master/CV.pdf)|  [Blog/Art](https://adityarn.github.io/kadal/) |
 
+## East Australian Current
+
+I study Southern Hemisphere western boundary currents, with a focus on the East Australian Current. At [UNSW Sydney](https://www.unsw.edu.au/research/oceanography/team), I investigate how these currents vary over time in a warming climate and what that means for regional climate and coastal environments.
 
 ## Drivers of Antarctic sea ice decline
 
- <figure>
-  <img src="./Images/seaIceProcesses_v2.png" alt="Sea ice processes" style="width:50%">
-  <figcaption>Processes driving the deccline of Antarctic sea ice over the period 2015--2023. See 
-<a href="https://www.science.org/doi/10.1126/sciadv.aeb0166"> <b>here</b> </a> for more details.</figcaption>
+What triggered the rapid decline in Antarctic sea ice after 2015? Strong winds mixed warm deep water upward and helped initiate ice loss, especially in East Antarctica. In West Antarctica, changes in longwave radiation also contributed.
+
+<figure>
+  <img src="Images/seaIceProcesses_v2.png" alt="Diagram of the ocean and atmospheric processes driving Antarctic sea ice loss">
+  <figcaption>Processes contributing to Antarctic sea ice decline from 2015 to 2023.</figcaption>
 </figure>
 
+[Read the study on Antarctic sea ice loss](https://doi.org/10.1126/sciadv.aeb0166)
 
-## Antarctic continental shelf and continental shelf break processes.
+## Antarctic continental shelf and continental shelf break processes
 
- <figure>
-  <img src="./Images/shelfRegimes_annotated.png" alt="Shelf Regimes" style="width:50%">
-  <figcaption>Antarctic continental shelf regimes showing cold (blue), warm (red), and intermediate (cyan) bottom temperature regimes. See 
-<a href="https://doi.org/10.1029/2018JC014907"> <b>here</b> </a> for more details.</figcaption>
+Where does Dense Shelf Water form around Antarctica, and how does it vary seasonally? Hydrographic observations reveal distinct shelf regimes, including regions where Dense Shelf Water forms and regions where warmer deep water reaches the shelf.
+
+<figure>
+  <img src="Images/shelfRegimes_annotated.png" alt="Map of Antarctica showing cold, warm, and intermediate shelf regimes">
+  <figcaption>Antarctic continental shelf regimes classified by bottom temperature as cold (blue), warm (red), or intermediate (cyan).</figcaption>
 </figure>
 
+[Read the study on Antarctic shelf regimes and Dense Shelf Water](https://doi.org/10.1029/2018JC014907)
 
 ## Oceanic heat transport pathways onto the Antarctic continental shelf
 
- <figure>
-  <img src="./Images/shelf_warm_cold_side_view_simplified.png" alt="Heat Pathways" style="width:65%">
-  <figcaption>Oceanic heat pathways delivering heat to ice shelves along the Antarctic coast are mediated by various processes. See 
-<a href="https://doi.org/10.1029/2022JC019310"> <b>here</b> </a> for more details.</figcaption>
+Why does warm Circumpolar Deep Water retain more heat on some shelves than others? The study identified a pathway for deep water to lose heat to the surface on the shelves of East Antarctica and the Weddell and Ross Seas.
+
+<figure>
+  <img src="Images/shelf_warm_cold_side_view_simplified.png" alt="Cross sections of warm and cold Antarctic shelves showing pathways of ocean heat">
+  <figcaption>Examples of ocean heat pathways toward Antarctic ice shelves.</figcaption>
 </figure>
 
+[Read the study on Circumpolar Deep Water transformation](https://doi.org/10.1029/2022JC019310)
 
-## Southern Ocean sea ice and polynya
+## Southern Ocean sea ice and polynyas {#southern-ocean-sea-ice-and-polynya}
 
+How did an opening in the sea ice persist over Maud Rise in 2017? Wind-driven transport carried salt across the current on the northern flank of Maud Rise. The added salt helped counter surface freshening from melting ice, allowing deep mixing to continue.
 
- <figure>
-  <img src="./Images/research/AN_edited_20231208.png" alt="Polynya illustration" style="width:65%">
-  <figcaption> Illustration of key processes invovled in the formation of the Maud Rise polynya. Study published [here](https://doi.org/10.1126/sciadv.adj0777). This illustration was produced by Claudia Ofelio. </figcaption>
+<figure>
+  <img src="Images/research/AN_edited_20231208.png" alt="Illustration of the ocean processes involved in forming the Maud Rise polynya">
+  <figcaption>Processes involved in forming the Maud Rise polynya. Illustration by Claudia Ofelio.</figcaption>
 </figure>
 
+[Read the study on wind-driven salt transport at Maud Rise](https://doi.org/10.1126/sciadv.adj0777)
 
+In related work, we examined how changes in the eastern Weddell Gyre affected the layering of the ocean around Maud Rise. A weaker inflow brought less salt into subsurface waters in the years before the 2017 opening.
 
-* [A study of the processes that sustained a long-lived polynya over the Maud Rise in 2017.](https://doi.org/10.1126/sciadv.adj0777)
-  * To form polynyas in the open ocean, the ocean needs to undergo deep vertical mixing which helps bring heat from the underlying layers. However, when deep mixing initiates and melts sea ice at the surface, the surface freshens. How did the ocean overcome this restratifying effect and sustain deep mixing to keep the polynya open in 2017 over the Maud Rise?
-  * The principal source of warm and saline waters in the Maud Rise is via the eastern limb of the Weddell Gyre. This current undergoes large interannual variability. How does this variability impact the stratification of the Maud Rise? Does this play a role in polynya formation?
-  
+[Read the preprint on Weddell Gyre variability](https://doi.org/10.22541/essoar.174017016.60623661/v1)
