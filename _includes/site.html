@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title$$if(home)$$else$ | Aditya Narayanan$endif$</title>
+$for(css)$
+  <link rel="stylesheet" href="$css$">
+$endfor$
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html"$if(home)$ aria-current="page"$endif$>Home</a>
+      <a href="publications.html"$if(publications)$ aria-current="page"$endif$>Publications</a>
+      <a href="research.html"$if(research)$ aria-current="page"$endif$>Research</a>
+      <a href="teaching.html"$if(teaching)$ aria-current="page"$endif$>Teaching</a>
+      <a href="outreach.html"$if(outreach)$ aria-current="page"$endif$>Outreach</a>
+      <a href="https://github.com/adityarn/CV/blob/master/CV.pdf">CV</a>
+    </nav>
+  </header>
+  <main id="main">
+$if(home)$
+$else$
+    <h1>$title$</h1>
+$endif$
+$body$
+  </main>
+  <footer class="site-footer">
+    <a href="index.html">Aditya Narayanan</a>
+    <a href="https://adityarn.github.io/kadal/">Blog/Art</a>
+  </footer>
+</body>
+</html>
