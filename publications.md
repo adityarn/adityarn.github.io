@@ -4,7 +4,18 @@ title: Publications
 
 ## Journal articles {#journals}
 
-::::: {.entries}
+<nav class="year-nav" aria-label="Journal articles by year">
+  <ul>
+    <li><a href="#year-2026">2026</a></li>
+    <li><a href="#year-2025">2025</a></li>
+    <li><a href="#year-2024">2024</a></li>
+    <li><a href="#year-2023">2023</a></li>
+    <li><a href="#year-2020">2020</a></li>
+    <li><a href="#year-2019">2019</a></li>
+  </ul>
+</nav>
+
+::::: {.entries .journal-articles}
 
 ### 2026 {#year-2026}
 
