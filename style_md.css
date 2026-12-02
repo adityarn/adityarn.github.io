@@ -177,3 +177,30 @@ figcaption { margin-top: .65rem; }
   font-size: 1.05rem;
   line-height: 1.4;
 }
+
+.news-entry {
+  display: grid;
+  grid-template-columns: clamp(5rem, 23vw, 10rem) minmax(0, 1fr);
+  gap: clamp(.75rem, 3vw, 1.25rem);
+  align-items: start;
+  padding-block: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.news-entry > p { margin: 0; }
+
+.news-entry img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: var(--tint);
+  border-radius: .35rem;
+}
+
+.news-entry-copy h3 {
+  margin-top: 0;
+  padding-top: 0;
+  border: 0;
+}
+
+.news-entry-copy p { margin-bottom: 0; }
